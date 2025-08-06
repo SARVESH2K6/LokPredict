@@ -1,0 +1,241 @@
+year,pc_name,state,party,electors,votes,turnout,margin,margin_%,state_enc,pc_name_enc,party_enc,prev_party_enc
+2009,Ahmadnagar,Maharashtra,Bharatiya Janta Party,1517951,787153,0.519,46731,0.059,0,0,0,-1
+2014,Ahmadnagar,Maharashtra,Bharatiya Janta Party,1699408,1062318,0.625,209122,0.197,0,0,0,0
+2019,Ahmadnagar,Maharashtra,Bharatiya Janta Party,1793677,1203797,0.673,281474,0.234,0,0,0,0
+2024,Ahmadnagar,Maharashtra,Others,1981866,1325477,0.669,28929,0.022,0,0,3,0
+2004,Ahmednagar,Maharashtra,Nationalist Congress Party,1295593,686554,0.53,75077,0.109,0,1,2,-1
+2004,Akola,Maharashtra,Bharatiya Janta Party,1271055,734524,0.578,106371,0.145,0,2,0,-1
+2009,Akola,Maharashtra,Bharatiya Janta Party,1480606,740014,0.5,64848,0.088,0,2,0,0
+2014,Akola,Maharashtra,Bharatiya Janta Party,1646463,978491,0.594,203116,0.208,0,2,0,0
+2019,Akola,Maharashtra,Bharatiya Janta Party,1757645,1119440,0.642,275596,0.246,0,2,0,0
+2024,Akola,Maharashtra,Bharatiya Janta Party,1890814,1173072,0.62,40626,0.035,0,2,0,0
+2004,Amravati,Maharashtra,Shiv Sena,1204881,675653,0.561,14234,0.021,0,3,4,-1
+2009,Amravati,Maharashtra,Shiv Sena,1423855,732573,0.515,61716,0.084,0,3,4,4
+2014,Amravati,Maharashtra,Shiv Sena,1611365,1004061,0.623,137932,0.137,0,3,4,4
+2019,Amravati,Maharashtra,Others,1752097,1112385,0.638,36951,0.033,0,3,3,4
+2024,Amravati,Maharashtra,Indian National Congress,1836078,1173579,0.639,19731,0.017,0,3,1,3
+2004,Aurangabad,Maharashtra,Shiv Sena,1636117,911532,0.557,121923,0.134,0,4,4,-1
+2009,Aurangabad,Maharashtra,Shiv Sena,1417964,598332,0.422,33014,0.055,0,4,4,4
+2014,Aurangabad,Maharashtra,Shiv Sena,1589393,982933,0.618,162000,0.165,0,4,4,4
+2019,Aurangabad,Maharashtra,Others,1762823,1198221,0.683,4492,0.004,0,4,3,4
+2024,Aurangabad,Maharashtra,Shiv Sena,2059710,1302197,0.632,134650,0.103,0,4,4,3
+2004,Baramati,Maharashtra,Nationalist Congress Party,1846635,892726,0.483,422975,0.474,0,5,2,-1
+2009,Baramati,Maharashtra,Nationalist Congress Party,1593460,734048,0.461,336831,0.459,0,5,2,2
+2014,Baramati,Maharashtra,Nationalist Congress Party,1813543,1066556,0.588,69719,0.065,0,5,2,2
+2019,Baramati,Maharashtra,Nationalist Congress Party,2025795,1304728,0.648,155774,0.119,0,5,2,2
+2024,Baramati,Maharashtra,Others,2372668,1412349,0.595,158333,0.112,0,5,3,2
+2004,Beed,Maharashtra,Nationalist Congress Party,1319891,882532,0.669,47412,0.054,0,6,2,-1
+2009,Beed,Maharashtra,Bharatiya Janta Party,1637239,1074052,0.656,140952,0.131,0,6,0,2
+2014,Beed,Maharashtra,Bharatiya Janta Party,1792650,1232202,0.687,136454,0.111,0,6,0,0
+2019,Beed,Maharashtra,Bharatiya Janta Party,1621102,1352399,0.836,168368,0.124,0,6,0,0
+2024,Beed,Maharashtra,Others,2142547,1522295,0.711,6553,0.004,0,6,3,0
+2004,Bhandara,Maharashtra,Bharatiya Janta Party,1006061,679727,0.676,3009,0.004,0,7,0,-1
+2019,Bhandara - Gon,Maharashtra,Bharatiya Janta Party,1756518,1244931,0.715,197394,0.159,0,8,0,-1
+2024,Bhandara - Gon,Maharashtra,Indian National Congress,1827188,1235073,0.676,37380,0.03,0,8,1,0
+2009,Bhandara - Gondiya,Maharashtra,Nationalist Congress Party,1450477,1030995,0.711,251915,0.244,0,9,2,-1
+2014,Bhandara - Gondiya,Maharashtra,Bharatiya Janta Party,1656284,1197196,0.723,149254,0.125,0,9,0,2
+2009,Bhiwandi,Maharashtra,Indian National Congress,1483176,584180,0.394,41364,0.071,0,10,1,-1
+2014,Bhiwandi,Maharashtra,Bharatiya Janta Party,1696589,875605,0.516,109450,0.125,0,10,0,1
+2019,Bhiwandi,Maharashtra,Bharatiya Janta Party,1785952,1005172,0.572,156329,0.156,0,10,0,0
+2024,Bhiwandi,Maharashtra,Others,2087244,1253399,0.601,66121,0.053,0,10,3,0
+2004,Buldhana,Maharashtra,Shiv Sena,1196627,760202,0.635,59907,0.079,0,11,4,-1
+2009,Buldhana,Maharashtra,Shiv Sena,1382736,853885,0.618,28078,0.033,0,11,4,4
+2014,Buldhana,Maharashtra,Shiv Sena,1596234,978626,0.613,159579,0.163,0,11,4,4
+2019,Buldhana,Maharashtra,Shiv Sena,1977994,1120359,0.57,133287,0.119,0,11,4,4
+2024,Buldhana,Maharashtra,Shiv Sena,1782700,1109496,0.622,29479,0.027,0,11,4,4
+2004,Chandrapur,Maharashtra,Bharatiya Janta Party,1329746,840271,0.632,59823,0.071,0,12,0,-1
+2009,Chandrapur,Maharashtra,Bharatiya Janta Party,1536352,898509,0.585,32495,0.036,0,12,0,0
+2014,Chandrapur,Maharashtra,Bharatiya Janta Party,1753690,1109743,0.633,236269,0.213,0,12,0,0
+2019,Chandrapur,Maharashtra,Indian National Congress,1846431,1238474,0.677,44763,0.036,0,12,1,0
+2024,Chandrapur,Maharashtra,Indian National Congress,1837906,1241304,0.675,260406,0.21,0,12,1,1
+2004,Chimur,Maharashtra,Bharatiya Janta Party,1113832,774672,0.696,98774,0.128,0,13,0,-1
+2004,Dahanu,Maharashtra,Indian National Congress,1605119,683263,0.426,63363,0.093,0,14,1,-1
+2004,Dhule,Maharashtra,Indian National Congress,1226114,455308,0.371,7765,0.017,0,15,1,-1
+2009,Dhule,Maharashtra,Bharatiya Janta Party,1575227,670487,0.426,19419,0.029,0,15,0,1
+2014,Dhule,Maharashtra,Bharatiya Janta Party,1674469,983083,0.587,130723,0.133,0,15,0,0
+2019,Dhule,Maharashtra,Bharatiya Janta Party,1787801,1085038,0.608,229243,0.211,0,15,0,0
+2024,Dhule,Maharashtra,Indian National Congress,2022061,1219295,0.603,3831,0.003,0,15,1,0
+2009,Dindori,Maharashtra,Bharatiya Janta Party,1432938,681629,0.476,37347,0.055,0,16,0,-1
+2014,Dindori,Maharashtra,Bharatiya Janta Party,1530139,970182,0.634,247619,0.255,0,16,0,0
+2019,Dindori,Maharashtra,Bharatiya Janta Party,1651955,1137631,0.694,198779,0.175,0,16,0,0
+2024,Dindori,Maharashtra,Others,1853387,1240910,0.67,113199,0.091,0,16,3,0
+2004,Erandol,Maharashtra,Bharatiya Janta Party,1214861,609392,0.502,8141,0.013,0,17,0,-1
+2019,Gadchiroli-Chi,Maharashtra,Bharatiya Janta Party,1522662,1142698,0.767,77526,0.068,0,18,0,-1
+2024,Gadchiroli-Chi,Maharashtra,Indian National Congress,1617207,1166360,0.721,141696,0.121,0,18,1,0
+2009,Gadchiroli-Chimur,Maharashtra,Indian National Congress,1285387,837822,0.652,28580,0.034,0,19,1,-1
+2014,Gadchiroli-Chimur,Maharashtra,Bharatiya Janta Party,1469767,1027129,0.699,236870,0.231,0,19,0,1
+2009,Hatkanangle,Maharashtra,Others,1458560,978507,0.671,95060,0.097,0,20,3,-1
+2014,Hatkanangle,Maharashtra,Others,1630598,1188871,0.729,177810,0.15,0,20,3,3
+2019,Hatkanangle,Maharashtra,Shiv Sena,1693449,1252211,0.744,96039,0.077,0,20,4,3
+2024,Hatkanangle,Maharashtra,Shiv Sena,1814277,1296024,0.714,13426,0.01,0,20,4,4
+2004,Hingoli,Maharashtra,Nationalist Congress Party,1189303,727547,0.612,12545,0.017,0,21,2,-1
+2009,Hingoli,Maharashtra,Shiv Sena,1369774,817580,0.597,73634,0.09,0,21,4,2
+2014,Hingoli,Maharashtra,Indian National Congress,1586194,1051164,0.663,1632,0.002,0,21,1,4
+2019,Hingoli,Maharashtra,Shiv Sena,1659433,1157516,0.7,277856,0.24,0,21,4,1
+2024,Hingoli,Maharashtra,Others,1817734,1159300,0.638,108602,0.094,0,21,3,4
+2004,Ichalkaranji,Maharashtra,Nationalist Congress Party,1215059,790264,0.65,101049,0.128,0,22,2,-1
+2004,Jalgaon,Maharashtra,Bharatiya Janta Party,1239241,616072,0.497,20646,0.034,0,23,0,-1
+2009,Jalgaon,Maharashtra,Bharatiya Janta Party,1549391,656612,0.424,96020,0.146,0,23,0,0
+2014,Jalgaon,Maharashtra,Bharatiya Janta Party,1707933,990332,0.58,383525,0.387,0,23,0,0
+2019,Jalgaon,Maharashtra,Bharatiya Janta Party,1845368,1088277,0.595,411617,0.378,0,23,0,0
+2024,Jalgaon,Maharashtra,Bharatiya Janta Party,1994046,1169553,0.587,251594,0.215,0,23,0,0
+2004,Jalna,Maharashtra,Bharatiya Janta Party,1242929,755991,0.608,61332,0.081,0,24,0,-1
+2009,Jalna,Maharashtra,Bharatiya Janta Party,1426255,797213,0.559,8482,0.011,0,24,0,0
+2014,Jalna,Maharashtra,Bharatiya Janta Party,1612054,1066259,0.661,206798,0.194,0,24,0,0
+2019,Jalna,Maharashtra,Bharatiya Janta Party,1765712,1208139,0.693,332815,0.275,0,24,0,0
+2024,Jalna,Maharashtra,Indian National Congress,1967574,1363409,0.693,109958,0.081,0,24,1,0
+2009,Kalyan,Maharashtra,Shiv Sena,1588507,544851,0.343,24202,0.044,0,25,4,-1
+2014,Kalyan,Maharashtra,Shiv Sena,1922046,824196,0.429,250749,0.304,0,25,4,4
+2019,Kalyan,Maharashtra,Shiv Sena,1861577,890313,0.485,344343,0.387,0,25,4,4
+2024,Kalyan,Maharashtra,Shiv Sena,2082221,1045736,0.502,209144,0.2,0,25,4,4
+2004,Karad,Maharashtra,Nationalist Congress Party,1181744,713822,0.604,196730,0.276,0,26,2,-1
+2004,Khed,Maharashtra,Shiv Sena,1319319,731759,0.555,20810,0.028,0,27,4,-1
+2004,Kolaba,Maharashtra,Indian National Congress,1250272,791940,0.633,31870,0.04,0,28,1,-1
+2004,Kolhapur,Maharashtra,Nationalist Congress Party,1162212,811534,0.698,14753,0.018,0,29,2,-1
+2009,Kolhapur,Maharashtra,Others,1583030,1029203,0.65,44800,0.044,0,29,3,2
+2014,Kolhapur,Maharashtra,Nationalist Congress Party,1758300,1260289,0.717,33259,0.026,0,29,2,3
+2019,Kolhapur,Maharashtra,Shiv Sena,1805949,1330852,0.742,270568,0.203,0,29,4,2
+2024,Kolhapur,Maharashtra,Indian National Congress,1936403,1393326,0.72,154964,0.111,0,29,1,4
+2004,Kopargaon,Maharashtra,Indian National Congress,1077519,666950,0.619,87331,0.131,0,30,1,-1
+2004,Latur,Maharashtra,Bharatiya Janta Party,1293202,820746,0.635,30891,0.038,0,31,0,-1
+2009,Latur,Maharashtra,Indian National Congress,1509987,829585,0.549,7975,0.01,0,31,1,0
+2014,Latur,Maharashtra,Bharatiya Janta Party,1682607,1057156,0.628,253395,0.24,0,31,0,1
+2019,Latur,Maharashtra,Bharatiya Janta Party,1802702,1176542,0.656,289111,0.246,0,31,0,0
+2024,Latur,Maharashtra,Indian National Congress,1977042,1239079,0.627,61881,0.05,0,31,1,0
+2009,Madha,Maharashtra,Nationalist Congress Party,1558442,919449,0.59,314459,0.342,0,32,2,-1
+2014,Madha,Maharashtra,Nationalist Congress Party,1727308,1079619,0.625,25344,0.023,0,32,2,2
+2019,Madha,Maharashtra,Bharatiya Janta Party,1825200,1216319,0.668,85764,0.071,0,32,0,2
+2024,Madha,Maharashtra,Others,1991454,1273418,0.639,120837,0.095,0,32,3,0
+2004,Malegaon,Maharashtra,Bharatiya Janta Party,1222363,590436,0.483,4528,0.008,0,33,0,-1
+2009,Maval,Maharashtra,Shiv Sena,1604886,718520,0.448,80619,0.112,0,34,4,-1
+2014,Maval,Maharashtra,Shiv Sena,1953741,1174335,0.601,157397,0.134,0,34,4,4
+2019,Maval,Maharashtra,Shiv Sena,2175681,1368872,0.636,215913,0.158,0,34,4,4
+2024,Maval,Maharashtra,Shiv Sena,2585018,1419401,0.549,96615,0.068,0,34,4,4
+2004,Mumbai North,Maharashtra,Indian National Congress,2377866,1119246,0.471,48271,0.043,0,35,1,-1
+2009,Mumbai North,Maharashtra,Indian National Congress,1608924,685035,0.426,5779,0.008,0,35,1,1
+2014,Mumbai North,Maharashtra,Bharatiya Janta Party,1783870,946562,0.531,446582,0.472,0,35,0,1
+2019,Mumbai North,Maharashtra,Bharatiya Janta Party,1563706,989759,0.641,465247,0.47,0,35,0,0
+2024,Mumbai North,Maharashtra,Bharatiya Janta Party,1811942,1035493,0.572,357608,0.345,0,35,0,0
+2004,Mumbai North Central,Maharashtra,Indian National Congress,1117487,514561,0.461,13329,0.026,0,36,1,-1
+2009,Mumbai North Central,Maharashtra,Indian National Congress,1681985,664652,0.395,174555,0.263,0,36,1,1
+2014,Mumbai North Central,Maharashtra,Bharatiya Janta Party,1738894,845292,0.486,186771,0.221,0,36,0,1
+2019,Mumbai North Central,Maharashtra,Bharatiya Janta Party,1610246,901784,0.567,130005,0.144,0,36,0,0
+2024,Mumbai North Central,Maharashtra,Indian National Congress,1744128,910562,0.522,16514,0.018,0,36,1,0
+2004,Mumbai North East,Maharashtra,Indian National Congress,1974560,925623,0.469,99400,0.107,0,37,1,-1
+2009,Mumbai North East,Maharashtra,Nationalist Congress Party,1572890,667955,0.425,2933,0.004,0,37,2,1
+2014,Mumbai North East,Maharashtra,Bharatiya Janta Party,1668357,861761,0.517,317122,0.368,0,37,0,2
+2019,Mumbai North East,Maharashtra,Bharatiya Janta Party,1527514,908993,0.603,226486,0.249,0,37,0,0
+2024,Mumbai North East,Maharashtra,Others,1636890,926469,0.566,29861,0.032,0,37,3,0
+2004,Mumbai North West,Maharashtra,Indian National Congress,1515745,747677,0.493,47358,0.063,0,38,1,-1
+2009,Mumbai North West,Maharashtra,Indian National Congress,1604992,707303,0.441,38387,0.054,0,38,1,1
+2014,Mumbai North West,Maharashtra,Shiv Sena,1775428,895517,0.504,183028,0.204,0,38,4,1
+2019,Mumbai North West,Maharashtra,Shiv Sena,1908991,941497,0.503,260328,0.277,0,38,4,4
+2024,Mumbai North West,Maharashtra,Shiv Sena,1735088,954939,0.55,48,0.0,0,38,4,4
+2004,Mumbai South,Maharashtra,Indian National Congress,620431,274343,0.442,10246,0.037,0,39,1,-1
+2009,Mumbai South,Maharashtra,Indian National Congress,1589811,641597,0.404,112682,0.176,0,39,1,1
+2014,Mumbai South,Maharashtra,Shiv Sena,1485846,780715,0.525,128148,0.164,0,39,4,1
+2019,Mumbai South,Maharashtra,Shiv Sena,1537955,801611,0.531,100067,0.125,0,39,4,4
+2024,Mumbai South,Maharashtra,Others,1536168,773113,0.503,52673,0.068,0,39,3,4
+2004,Mumbai South Central,Maharashtra,Shiv Sena,704452,347937,0.494,22188,0.064,0,40,4,-1
+2009,Mumbai South Central,Maharashtra,Indian National Congress,1515899,598877,0.395,75706,0.126,0,40,1,4
+2014,Mumbai South Central,Maharashtra,Shiv Sena,1447885,769060,0.531,138342,0.18,0,40,4,1
+2019,Mumbai South Central,Maharashtra,Shiv Sena,1388390,797250,0.584,152139,0.191,0,40,4,4
+2024,Mumbai South Central,Maharashtra,Others,1474405,794524,0.539,53384,0.067,0,40,3,4
+2004,Nagpur,Maharashtra,Indian National Congress,1630894,792180,0.486,99483,0.126,0,41,1,-1
+2009,Nagpur,Maharashtra,Indian National Congress,1738920,755714,0.435,24399,0.032,0,41,1,1
+2014,Nagpur,Maharashtra,Bharatiya Janta Party,1900787,1085058,0.571,284828,0.263,0,41,0,1
+2019,Nagpur,Maharashtra,Bharatiya Janta Party,2060047,1186051,0.578,216009,0.182,0,41,0,0
+2024,Nagpur,Maharashtra,Bharatiya Janta Party,2223281,1211321,0.545,137603,0.114,0,41,0,0
+2004,Nanded,Maharashtra,Bharatiya Janta Party,1445611,798771,0.553,24335,0.03,0,42,0,-1
+2009,Nanded,Maharashtra,Indian National Congress,1439015,774850,0.539,74614,0.096,0,42,1,0
+2014,Nanded,Maharashtra,Indian National Congress,1687057,1013350,0.601,81455,0.08,0,42,1,1
+2019,Nanded,Maharashtra,Bharatiya Janta Party,1632971,1129350,0.695,40148,0.036,0,42,0,1
+2024,Nanded,Maharashtra,Indian National Congress,1851843,1128254,0.609,59442,0.053,0,42,1,0
+2004,Nandurbar,Maharashtra,Indian National Congress,1218524,639614,0.525,107621,0.168,0,43,1,-1
+2009,Nandurbar,Maharashtra,Indian National Congress,1455543,766408,0.527,79949,0.104,0,43,1,1
+2014,Nandurbar,Maharashtra,Bharatiya Janta Party,1672715,1116676,0.668,106905,0.096,0,43,0,1
+2019,Nandurbar,Maharashtra,Bharatiya Janta Party,1796321,1281738,0.726,95629,0.075,0,43,0,0
+2024,Nandurbar,Maharashtra,Indian National Congress,1970327,1393669,0.707,159120,0.114,0,43,1,0
+2004,Nashik,Maharashtra,Nationalist Congress Party,1522672,656071,0.431,15058,0.023,0,44,2,-1
+2009,Nashik,Maharashtra,Nationalist Congress Party,1448414,656930,0.454,22032,0.034,0,44,2,2
+2014,Nashik,Maharashtra,Shiv Sena,1593237,937405,0.588,187336,0.2,0,44,4,2
+2019,Nashik,Maharashtra,Shiv Sena,1764151,1121232,0.64,292204,0.261,0,44,4,4
+2024,Nashik,Maharashtra,Others,2030124,1237204,0.609,162001,0.131,0,44,3,4
+2004,Osmanabad,Maharashtra,Shiv Sena,1072645,637182,0.594,1649,0.003,0,45,4,-1
+2009,Osmanabad,Maharashtra,Nationalist Congress Party,1608852,924810,0.575,6787,0.007,0,45,2,4
+2014,Osmanabad,Maharashtra,Shiv Sena,1726793,1118151,0.648,234325,0.21,0,45,4,2
+2019,Osmanabad,Maharashtra,Shiv Sena,1783129,1204730,0.681,127566,0.106,0,45,4,4
+2024,Osmanabad,Maharashtra,Others,1992737,1281052,0.643,329846,0.257,0,45,3,4
+2009,Palghar,Maharashtra,Others,1523061,732599,0.481,12360,0.017,0,46,3,-1
+2014,Palghar,Maharashtra,Bharatiya Janta Party,1578077,992618,0.629,239520,0.241,0,46,0,3
+2019,Palghar,Maharashtra,Shiv Sena,1727531,1201941,0.713,88883,0.074,0,46,4,0
+2024,Palghar,Maharashtra,Bharatiya Janta Party,2148514,1376074,0.641,183306,0.133,0,46,0,4
+2004,Pandharpur,Maharashtra,Others,1294407,688282,0.532,99693,0.145,0,47,3,-1
+2004,Parbhani,Maharashtra,Shiv Sena,1155668,675417,0.584,56171,0.083,0,48,4,-1
+2009,Parbhani,Maharashtra,Shiv Sena,1610088,870761,0.541,65418,0.075,0,48,4,4
+2014,Parbhani,Maharashtra,Shiv Sena,1803792,1162233,0.644,127155,0.109,0,48,4,4
+2019,Parbhani,Maharashtra,Shiv Sena,1902298,1252782,0.661,42199,0.034,0,48,4,4
+2024,Parbhani,Maharashtra,Others,2123056,1331176,0.627,134061,0.101,0,48,3,4
+2004,Pune,Maharashtra,Indian National Congress,1608614,768826,0.478,73176,0.095,0,49,1,-1
+2009,Pune,Maharashtra,Indian National Congress,1806953,734482,0.407,25701,0.035,0,49,1,1
+2014,Pune,Maharashtra,Bharatiya Janta Party,1835836,993274,0.541,315769,0.318,0,49,0,1
+2019,Pune,Maharashtra,Bharatiya Janta Party,1997594,1035236,0.524,324628,0.314,0,49,0,0
+2024,Pune,Maharashtra,Bharatiya Janta Party,2061276,1104572,0.536,123038,0.111,0,49,0,0
+2009,Raigad,Maharashtra,Shiv Sena,1359830,769264,0.566,146521,0.19,0,50,4,-1
+2014,Raigad,Maharashtra,Shiv Sena,1532781,987766,0.644,2110,0.002,0,50,4,4
+2019,Raigad,Maharashtra,Nationalist Congress Party,1598012,1025467,0.649,31438,0.031,0,50,2,4
+2024,Raigad,Maharashtra,Nationalist Congress Party,1668372,1013272,0.607,82784,0.082,0,50,2,2
+2004,Rajapur,Maharashtra,Shiv Sena,835714,480243,0.575,80899,0.168,0,51,4,-1
+2004,Ramtek,Maharashtra,Shiv Sena,1148759,647268,0.563,14102,0.022,0,52,4,-1
+2009,Ramtek,Maharashtra,Indian National Congress,1502900,765020,0.509,16701,0.022,0,52,1,4
+2014,Ramtek,Maharashtra,Shiv Sena,1677245,1050316,0.626,175791,0.167,0,52,4,1
+2019,Ramtek,Maharashtra,Shiv Sena,1818912,1196744,0.665,126783,0.106,0,52,4,4
+2024,Ramtek,Maharashtra,Indian National Congress,2049085,1252512,0.611,76768,0.061,0,52,1,4
+2004,Ratnagiri,Maharashtra,Shiv Sena,914770,560620,0.613,148968,0.266,0,53,4,-1
+2019,Ratnagiri - Si,Maharashtra,Shiv Sena,1393965,901102,0.656,178322,0.198,0,54,4,-1
+2024,Ratnagiri - Si,Maharashtra,Bharatiya Janta Party,1451630,914038,0.63,47858,0.052,0,54,0,4
+2009,Ratnagiri - Sindhudurg,Maharashtra,Indian National Congress,1252255,719855,0.575,46750,0.065,0,55,1,-1
+2014,Ratnagiri - Sindhudurg,Maharashtra,Shiv Sena,1367361,896256,0.656,150051,0.167,0,55,4,1
+2009,Raver,Maharashtra,Bharatiya Janta Party,1418691,720215,0.508,28218,0.039,0,56,0,-1
+2014,Raver,Maharashtra,Bharatiya Janta Party,1593370,1009213,0.633,318068,0.315,0,56,0,0
+2019,Raver,Maharashtra,Bharatiya Janta Party,1707838,1092971,0.645,335882,0.307,0,56,0,0
+2024,Raver,Maharashtra,Bharatiya Janta Party,1821750,1171666,0.643,272183,0.232,0,56,0,0
+2004,Sangli,Maharashtra,Indian National Congress,1186416,692440,0.584,81623,0.118,0,57,1,-1
+2009,Sangli,Maharashtra,Indian National Congress,1490571,778760,0.523,39783,0.051,0,57,1,1
+2014,Sangli,Maharashtra,Bharatiya Janta Party,1649107,1046659,0.635,239292,0.229,0,57,0,1
+2019,Sangli,Maharashtra,Bharatiya Janta Party,1424936,1189958,0.84,164352,0.138,0,57,0,0
+2024,Sangli,Maharashtra,Others,1868174,1168744,0.626,100053,0.086,0,57,3,0
+2004,Satara,Maharashtra,Nationalist Congress Party,1149290,673093,0.586,3957,0.006,0,58,2,-1
+2009,Satara,Maharashtra,Nationalist Congress Party,1546146,816703,0.528,297515,0.364,0,58,2,2
+2014,Satara,Maharashtra,Nationalist Congress Party,1719998,976681,0.568,366594,0.375,0,58,2,2
+2019,Satara,Maharashtra,Nationalist Congress Party,1753567,1115434,0.641,126528,0.113,0,58,2,2
+2024,Satara,Maharashtra,Bharatiya Janta Party,1889740,1198004,0.634,32771,0.027,0,58,0,2
+2009,Shirdi,Maharashtra,Shiv Sena,1317890,663964,0.504,132751,0.2,0,59,4,-1
+2014,Shirdi,Maharashtra,Shiv Sena,1459712,932645,0.639,199922,0.214,0,59,4,4
+2019,Shirdi,Maharashtra,Shiv Sena,1524878,1029362,0.679,120195,0.117,0,59,4,4
+2024,Shirdi,Maharashtra,Others,1677335,1059864,0.632,50529,0.048,0,59,3,4
+2009,Shirur,Maharashtra,Shiv Sena,1630466,839734,0.515,178611,0.213,0,60,4,-1
+2014,Shirur,Maharashtra,Shiv Sena,1824112,1089506,0.597,301814,0.277,0,60,4,4
+2019,Shirur,Maharashtra,Nationalist Congress Party,2045438,1293117,0.635,58483,0.045,0,60,2,4
+2024,Shirur,Maharashtra,Others,2539702,1374464,0.541,140951,0.103,0,60,3,2
+2004,Sholapur,Maharashtra,Bharatiya Janta Party,1187231,657089,0.554,5798,0.009,0,61,0,-1
+2009,Solapur,Maharashtra,Indian National Congress,1594138,743336,0.466,99632,0.134,0,62,1,-1
+2014,Solapur,Maharashtra,Bharatiya Janta Party,1702755,951201,0.559,149674,0.157,0,62,0,1
+2019,Solapur,Maharashtra,Bharatiya Janta Party,1747242,1084514,0.624,158608,0.146,0,62,0,0
+2024,Solapur,Maharashtra,Indian National Congress,2030119,1204485,0.593,74197,0.062,0,62,1,0
+2004,Thane,Maharashtra,Shiv Sena,3240342,1313006,0.405,22258,0.017,0,63,4,-1
+2009,Thane,Maharashtra,Nationalist Congress Party,1806803,749910,0.415,49020,0.065,0,63,2,4
+2014,Thane,Maharashtra,Shiv Sena,2073442,1054189,0.508,281299,0.267,0,63,4,2
+2019,Thane,Maharashtra,Shiv Sena,2178348,1170518,0.547,412145,0.352,0,63,4,4
+2024,Thane,Maharashtra,Shiv Sena,2507372,1309068,0.522,217011,0.166,0,63,4,4
+2004,Wardha,Maharashtra,Bharatiya Janta Party,1144924,625840,0.547,3188,0.005,0,64,0,-1
+2009,Wardha,Maharashtra,Indian National Congress,1408781,769846,0.547,95918,0.125,0,64,1,0
+2014,Wardha,Maharashtra,Bharatiya Janta Party,1564553,1013445,0.648,215783,0.213,0,64,0,1
+2019,Wardha,Maharashtra,Bharatiya Janta Party,1679788,1072570,0.642,187191,0.175,0,64,0,0
+2024,Wardha,Maharashtra,Others,1682771,1095012,0.651,81648,0.075,0,64,3,0
+2004,Washim,Maharashtra,Shiv Sena,1151886,719643,0.625,60898,0.085,0,65,4,-1
+2004,Yavatmal,Maharashtra,Bharatiya Janta Party,1133605,663001,0.585,56804,0.086,0,66,0,-1
+2019,Yavatmal-Washi,Maharashtra,Shiv Sena,1812059,1174220,0.65,117939,0.1,0,67,4,-1
+2024,Yavatmal-Washi,Maharashtra,Others,1940916,1225530,0.631,94473,0.077,0,67,3,4
+2009,Yavatmal-Washim,Maharashtra,Shiv Sena,1554042,840574,0.541,56951,0.068,0,68,4,-1
+2014,Yavatmal-Washim,Maharashtra,Shiv Sena,1743498,1032949,0.593,93816,0.091,0,68,4,4

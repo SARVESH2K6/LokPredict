@@ -1,0 +1,131 @@
+year,pc_name,state,party,electors,votes,turnout,margin,margin_%,state_enc,pc_name_enc,party_enc,prev_party_enc
+2004,Ahmedabad,Gujarat,Bharatiya Janta Party,1382793,548391.0,0.397,77605.0,0.142,0,0,0,-1
+2009,Ahmedabad East,Gujarat,Bharatiya Janta Party,1411761,597395.0,0.423,86056.0,0.144,0,1,0,-1
+2014,Ahmedabad East,Gujarat,Bharatiya Janta Party,1601832,985525.0,0.615,326633.0,0.331,0,1,0,0
+2019,Ahmedabad East,Gujarat,Bharatiya Janta Party,1713598,1116367.0,0.657,434330.0,0.389,0,1,0,0
+2024,Ahmedabad East,Gujarat,Bharatiya Janta Party,2038162,1128339.0,0.554,461755.0,0.409,0,1,0,0
+2009,Ahmedabad West,Gujarat,Bharatiya Janta Party,1431080,690071.0,0.482,91127.0,0.132,0,2,0,-1
+2014,Ahmedabad West,Gujarat,Bharatiya Janta Party,1534400,964609.0,0.629,320311.0,0.332,0,2,0,0
+2019,Ahmedabad West,Gujarat,Bharatiya Janta Party,1580673,997024.0,0.64,321546.0,0.323,0,2,0,0
+2024,Ahmedabad West,Gujarat,Bharatiya Janta Party,1726987,966646.0,0.56,286437.0,0.296,0,2,0,0
+2004,Amreli,Gujarat,Indian National Congress,1025515,475548.0,0.464,2030.0,0.004,0,3,1,-1
+2009,Amreli,Gujarat,Bharatiya Janta Party,1312733,524642.0,0.4,37317.0,0.071,0,3,0,1
+2014,Amreli,Gujarat,Bharatiya Janta Party,1486286,808816.0,0.544,156232.0,0.193,0,3,0,0
+2019,Amreli,Gujarat,Bharatiya Janta Party,1602346,909167.0,0.578,201431.0,0.222,0,3,0,0
+2024,Amreli,Gujarat,Bharatiya Janta Party,1732810,876426.0,0.506,321068.0,0.366,0,3,0,0
+2004,Anand,Gujarat,Indian National Congress,1145550,591698.0,0.517,61085.0,0.103,0,4,1,-1
+2009,Anand,Gujarat,Indian National Congress,1397162,676072.0,0.484,67318.0,0.1,0,4,1,1
+2014,Anand,Gujarat,Bharatiya Janta Party,1496859,970894.0,0.649,63426.0,0.065,0,4,0,1
+2019,Anand,Gujarat,Bharatiya Janta Party,1614307,1108661.0,0.698,197718.0,0.178,0,4,0,0
+2024,Anand,Gujarat,Bharatiya Janta Party,1780182,1167969.0,0.656,89939.0,0.077,0,4,0,0
+2004,Banaskantha,Gujarat,Indian National Congress,1311847,642570.0,0.49,6928.0,0.011,0,5,1,-1
+2009,Banaskantha,Gujarat,Indian National Congress,1296871,646305.0,0.498,10301.0,0.016,0,5,1,1
+2014,Banaskantha,Gujarat,Bharatiya Janta Party,1515711,886634.0,0.585,202334.0,0.228,0,5,0,1
+2019,Banaskantha,Gujarat,Bharatiya Janta Party,1512076,1102081.0,0.737,368296.0,0.334,0,5,0,0
+2024,Banaskantha,Gujarat,Indian National Congress,1961924,1375903.0,0.701,30406.0,0.022,0,5,1,0
+2009,Bardoli,Gujarat,Indian National Congress,1440215,832705.0,0.578,58985.0,0.071,0,6,1,-1
+2014,Bardoli,Gujarat,Bharatiya Janta Party,1614106,1206179.0,0.747,123884.0,0.103,0,6,0,1
+2019,Bardoli,Gujarat,Bharatiya Janta Party,1779851,1348038.0,0.77,215447.0,0.16,0,6,0,0
+2024,Bardoli,Gujarat,Bharatiya Janta Party,2048408,1339333.0,0.654,230253.0,0.172,0,6,0,0
+2004,Baroda,Gujarat,Bharatiya Janta Party,1656867,651977.0,0.394,6603.0,0.01,0,7,0,-1
+2004,Bharuch,Gujarat,Bharatiya Janta Party,1239670,680519.0,0.549,72202.0,0.106,0,8,0,-1
+2009,Bharuch,Gujarat,Bharatiya Janta Party,1311539,749381.0,0.571,27232.0,0.036,0,8,0,0
+2014,Bharuch,Gujarat,Bharatiya Janta Party,1417548,1060211.0,0.748,153273.0,0.145,0,8,0,0
+2019,Bharuch,Gujarat,Bharatiya Janta Party,1522113,1149725.0,0.76,334214.0,0.291,0,8,0,0
+2024,Bharuch,Gujarat,Bharatiya Janta Party,1723353,1198964.0,0.696,85696.0,0.071,0,8,0,0
+2004,Bhavnagar,Gujarat,Bharatiya Janta Party,1236416,444803.0,0.36,80426.0,0.181,0,9,0,-1
+2009,Bhavnagar,Gujarat,Bharatiya Janta Party,1381619,623341.0,0.451,5893.0,0.009,0,9,0,0
+2014,Bhavnagar,Gujarat,Bharatiya Janta Party,1594531,917402.0,0.575,295488.0,0.322,0,9,0,0
+2019,Bhavnagar,Gujarat,Bharatiya Janta Party,1734124,1041279.0,0.61,329519.0,0.316,0,9,0,0
+2024,Bhavnagar,Gujarat,Bharatiya Janta Party,1916900,1047232.0,0.546,455289.0,0.435,0,9,0,0
+2004,Bulsar,Gujarat,Indian National Congress,1319778,689966.0,0.523,44486.0,0.064,0,10,1,-1
+2004,Chhota Udaipur,Gujarat,Indian National Congress,1065416,556493.0,0.522,36239.0,0.065,0,11,1,-1
+2009,Chhota Udaipur,Gujarat,Bharatiya Janta Party,1412306,765220.0,0.542,26998.0,0.035,0,11,0,1
+2014,Chhota Udaipur,Gujarat,Bharatiya Janta Party,1536305,1100542.0,0.716,179729.0,0.163,0,11,0,0
+2019,Chhota Udaipur,Gujarat,Bharatiya Janta Party,1433397,1232459.0,0.883,377943.0,0.307,0,11,0,0
+2024,Chhota Udaipur,Gujarat,Bharatiya Janta Party,1821708,1267719.0,0.696,398777.0,0.315,0,11,0,0
+2004,Dahod,Gujarat,Bharatiya Janta Party,1212453,517809.0,0.427,361.0,0.001,0,12,0,-1
+2009,Dahod,Gujarat,Indian National Congress,1194821,534414.0,0.447,58536.0,0.11,0,12,1,0
+2014,Dahod,Gujarat,Bharatiya Janta Party,1411765,900381.0,0.638,230354.0,0.256,0,12,0,1
+2019,Dahod,Gujarat,Bharatiya Janta Party,1542941,1063212.0,0.71,127596.0,0.12,0,12,0,0
+2024,Dahod,Gujarat,Bharatiya Janta Party,1875136,1118294.0,0.596,333677.0,0.298,0,12,0,0
+2004,Dhandhuka,Gujarat,Bharatiya Janta Party,1156178,516531.0,0.447,22794.0,0.044,0,13,0,-1
+2004,Gandhinagar,Gujarat,Bharatiya Janta Party,2126829,845212.0,0.397,217138.0,0.257,0,14,0,-1
+2009,Gandhinagar,Gujarat,Bharatiya Janta Party,1555709,791098.0,0.509,121747.0,0.154,0,14,0,0
+2014,Gandhinagar,Gujarat,Bharatiya Janta Party,1733972,1135495.0,0.655,483121.0,0.425,0,14,0,0
+2019,Gandhinagar,Gujarat,Bharatiya Janta Party,1874564,1284090.0,0.693,557014.0,0.434,0,14,0,0
+2024,Gandhinagar,Gujarat,Bharatiya Janta Party,2182736,1321802.0,0.606,744716.0,0.563,0,14,0,0
+2004,Godhra,Gujarat,Bharatiya Janta Party,1143516,537101.0,0.47,53719.0,0.1,0,15,0,-1
+2004,Jamnagar,Gujarat,Indian National Congress,1072175,433392.0,0.404,5593.0,0.013,0,16,1,-1
+2009,Jamnagar,Gujarat,Indian National Congress,1298599,594603.0,0.458,26418.0,0.044,0,16,1,1
+2014,Jamnagar,Gujarat,Bharatiya Janta Party,1470952,852643.0,0.58,175289.0,0.206,0,16,0,1
+2019,Jamnagar,Gujarat,Bharatiya Janta Party,1615693,1010965.0,0.631,236804.0,0.234,0,16,0,0
+2024,Jamnagar,Gujarat,Bharatiya Janta Party,1817864,1051235.0,0.578,238008.0,0.226,0,16,0,0
+2004,Junagadh,Gujarat,Indian National Congress,1239398,658280.0,0.531,40921.0,0.062,0,17,1,-1
+2009,Junagadh,Gujarat,Bharatiya Janta Party,1313064,760085.0,0.579,13759.0,0.018,0,17,0,1
+2014,Junagadh,Gujarat,Bharatiya Janta Party,1485543,941378.0,0.634,135832.0,0.144,0,17,0,0
+2019,Junagadh,Gujarat,Bharatiya Janta Party,1576209,1005224.0,0.648,150185.0,0.149,0,17,0,0
+2024,Junagadh,Gujarat,Bharatiya Janta Party,1795110,1068253.0,0.595,135494.0,0.127,0,17,0,0
+2009,Kachchh,Gujarat,Bharatiya Janta Party,1325614,564099.0,0.426,71343.0,0.126,0,18,0,-1
+2014,Kachchh,Gujarat,Bharatiya Janta Party,1533782,946240.0,0.617,254482.0,0.269,0,18,0,0
+2019,Kachchh,Gujarat,Bharatiya Janta Party,1949895,1023198.0,0.534,305513.0,0.299,0,18,0,0
+2024,Kachchh,Gujarat,Bharatiya Janta Party,1943136,1095157.0,0.564,268782.0,0.245,0,18,0,0
+2004,Kaira,Gujarat,Indian National Congress,1146245,450808.0,0.393,56749.0,0.126,0,19,1,-1
+2004,Kapadvanj,Gujarat,Indian National Congress,1265350,595296.0,0.471,79435.0,0.133,0,20,1,-1
+2009,Kheda,Gujarat,Indian National Congress,1448571,602867.0,0.416,846.0,0.001,0,21,1,-1
+2014,Kheda,Gujarat,Bharatiya Janta Party,1599476,955906.0,0.598,232901.0,0.244,0,21,0,1
+2019,Kheda,Gujarat,Bharatiya Janta Party,1697520,1098633.0,0.658,367145.0,0.334,0,21,0,0
+2024,Kheda,Gujarat,Bharatiya Janta Party,2007404,1175848.0,0.586,357758.0,0.304,0,21,0,0
+2004,Kutch,Gujarat,Bharatiya Janta Party,1006563,458980.0,0.456,28990.0,0.063,0,22,0,-1
+2009,Mahesana,Gujarat,Bharatiya Janta Party,1393970,692685.0,0.497,21865.0,0.032,0,23,0,-1
+2014,Mahesana,Gujarat,Bharatiya Janta Party,1498219,1004258.0,0.67,208891.0,0.208,0,23,0,0
+2019,Mahesana,Gujarat,Bharatiya Janta Party,1607923,1081938.0,0.68,281519.0,0.26,0,23,0,0
+2024,Mahesana,Gujarat,Bharatiya Janta Party,1770617,1076827.0,0.608,328046.0,0.305,0,23,0,0
+2004,Mandvi,Gujarat,Indian National Congress,1149161,644719.0,0.561,173382.0,0.269,0,24,1,-1
+2004,Mehsana,Gujarat,Indian National Congress,1236066,695357.0,0.563,14511.0,0.021,0,25,1,-1
+2009,Navsari,Gujarat,Bharatiya Janta Party,1623415,757579.0,0.467,132643.0,0.175,0,26,0,-1
+2014,Navsari,Gujarat,Bharatiya Janta Party,1764622,1160747.0,0.658,558116.0,0.481,0,26,0,0
+2019,Navsari,Gujarat,Bharatiya Janta Party,1904607,1308018.0,0.692,689668.0,0.527,0,26,0,0
+2024,Navsari,Gujarat,Bharatiya Janta Party,2223550,1338216.0,0.602,773551.0,0.578,0,26,0,0
+2009,Panchmahal,Gujarat,Bharatiya Janta Party,1423385,606673.0,0.426,2081.0,0.003,0,27,0,-1
+2014,Panchmahal,Gujarat,Bharatiya Janta Party,1576667,933461.0,0.592,170596.0,0.183,0,27,0,0
+2019,Panchmahal,Gujarat,Bharatiya Janta Party,1696054,1083676.0,0.651,428541.0,0.395,0,27,0,0
+2024,Panchmahal,Gujarat,Bharatiya Janta Party,1896743,1131497.0,0.597,509342.0,0.45,0,27,0,0
+2004,Patan,Gujarat,Bharatiya Janta Party,1132998,538059.0,0.475,23624.0,0.044,0,28,0,-1
+2009,Patan,Gujarat,Indian National Congress,1417623,633160.0,0.447,18504.0,0.029,0,28,1,0
+2014,Patan,Gujarat,Bharatiya Janta Party,1628641,955799.0,0.587,138719.0,0.145,0,28,0,1
+2019,Patan,Gujarat,Bharatiya Janta Party,1689822,1126256.0,0.675,193879.0,0.172,0,28,0,0
+2024,Patan,Gujarat,Bharatiya Janta Party,2019916,1193125.0,0.591,31876.0,0.027,0,28,0,0
+2004,Porbandar,Gujarat,Bharatiya Janta Party,995027,490331.0,0.493,5703.0,0.012,0,29,0,-1
+2009,Porbandar,Gujarat,Indian National Congress,1385818,660768.0,0.477,39503.0,0.06,0,29,1,0
+2014,Porbandar,Gujarat,Bharatiya Janta Party,1539223,809433.0,0.526,267971.0,0.331,0,29,0,1
+2019,Porbandar,Gujarat,Bharatiya Janta Party,1626015,949947.0,0.589,229823.0,0.242,0,29,0,0
+2024,Porbandar,Gujarat,Bharatiya Janta Party,1768212,928977.0,0.525,383360.0,0.413,0,29,0,0
+2004,Rajkot,Gujarat,Bharatiya Janta Party,1650135,538380.0,0.326,143970.0,0.267,0,30,0,-1
+2009,Rajkot,Gujarat,Indian National Congress,1455072,649750.0,0.447,24735.0,0.038,0,30,1,0
+2014,Rajkot,Gujarat,Bharatiya Janta Party,1655717,1057069.0,0.638,246428.0,0.233,0,30,0,1
+2019,Rajkot,Gujarat,Bharatiya Janta Party,1839420,1195271.0,0.66,368407.0,0.308,0,30,0,0
+2024,Rajkot,Gujarat,Bharatiya Janta Party,2112273,1273542.0,0.603,484260.0,0.38,0,30,0,0
+2004,Sabarkantha,Gujarat,Indian National Congress,1272262,654380.0,0.514,39928.0,0.061,0,31,1,-1
+2009,Sabarkantha,Gujarat,Bharatiya Janta Party,1452240,717642.0,0.494,17160.0,0.024,0,31,0,1
+2014,Sabarkantha,Gujarat,Bharatiya Janta Party,1615840,1094002.0,0.677,84455.0,0.077,0,31,0,0
+2019,Sabarkantha,Gujarat,Bharatiya Janta Party,1695262,1218354.0,0.722,268987.0,0.221,0,31,0,0
+2024,Sabarkantha,Gujarat,Bharatiya Janta Party,1976349,1269358.0,0.642,155682.0,0.123,0,31,0,0
+2004,Surat,Gujarat,Bharatiya Janta Party,2377198,896233.0,0.377,150563.0,0.168,0,32,0,-1
+2009,Surat,Gujarat,Bharatiya Janta Party,1420969,695809.0,0.49,74798.0,0.107,0,32,0,0
+2014,Surat,Gujarat,Bharatiya Janta Party,1484068,947922.0,0.639,533190.0,0.562,0,32,0,0
+2019,Surat,Gujarat,Bharatiya Janta Party,1606425,1068412.0,0.672,548230.0,0.513,0,32,0,0
+2024,Surat,Gujarat,Bharatiya Janta Party,1606425,0.0,0.5717674418604652,202306.98449612403,0.19758914728682167,0,32,0,0
+2004,Surendranagar,Gujarat,Bharatiya Janta Party,1109656,455520.0,0.411,33944.0,0.075,0,33,0,-1
+2009,Surendranagar,Gujarat,Indian National Congress,1475820,586318.0,0.397,4831.0,0.008,0,33,1,0
+2014,Surendranagar,Gujarat,Bharatiya Janta Party,1656657,944677.0,0.57,202907.0,0.215,0,33,0,1
+2019,Surendranagar,Gujarat,Bharatiya Janta Party,1812702,1077726.0,0.599,277437.0,0.257,0,33,0,0
+2024,Surendranagar,Gujarat,Bharatiya Janta Party,2033419,1131377.0,0.556,261617.0,0.231,0,33,0,0
+2009,Vadodara,Gujarat,Bharatiya Janta Party,1524060,747196.0,0.49,136028.0,0.182,0,34,0,-1
+2014,Vadodara,Gujarat,Bharatiya Janta Party,1638321,1161577.0,0.709,570128.0,0.491,0,34,0,0
+2019,Vadodara,Gujarat,Bharatiya Janta Party,1707484,1222348.0,0.726,589177.0,0.482,0,34,0,0
+2024,Vadodara,Gujarat,Bharatiya Janta Party,1949573,1212149.0,0.622,582126.0,0.48,0,34,0,0
+2009,Valsad,Gujarat,Indian National Congress,1380245,774452.0,0.561,7169.0,0.009,0,35,1,-1
+2014,Valsad,Gujarat,Bharatiya Janta Party,1512061,1122203.0,0.742,208004.0,0.185,0,35,0,1
+2019,Valsad,Gujarat,Bharatiya Janta Party,1628352,1260377.0,0.786,353797.0,0.281,0,35,0,0
+2024,Valsad,Gujarat,Bharatiya Janta Party,1859974,1361411.0,0.732,210704.0,0.155,0,35,0,0

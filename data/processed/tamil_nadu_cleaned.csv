@@ -1,0 +1,195 @@
+year,pc_name,state,party,electors,votes,turnout,margin,margin_%,state_enc,pc_name_enc,party_enc,prev_party_enc
+2004,Arakkonam,Tamil Nadu,Others,1160259,773529,0.667,102196,0.132,0,0,3,-1
+2009,Arakkonam,Tamil Nadu,Dravida Munnetra Kazhagam,1098607,854683,0.778,109796,0.128,0,0,1,3
+2014,Arakkonam,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1401545,1089052,0.777,240766,0.221,0,0,0,1
+2019,Arakkonam,Tamil Nadu,Dravida Munnetra Kazhagam,1461110,1178060,0.815,328956,0.279,0,0,1,0
+2024,Arakkonam,Tamil Nadu,Dravida Munnetra Kazhagam,1562871,1163822,0.745,306559,0.263,0,0,1,1
+2009,Arani,Tamil Nadu,Indian National Congress,1097865,843076,0.768,106830,0.127,0,1,2,-1
+2014,Arani,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1369668,1096046,0.8,243844,0.222,0,1,0,2
+2019,Arani,Tamil Nadu,Indian National Congress,1407725,1143907,0.825,230806,0.202,0,1,2,0
+2024,Arani,Tamil Nadu,Dravida Munnetra Kazhagam,1496118,1140261,0.762,208766,0.183,0,1,1,2
+2004,Chengalpattu,Tamil Nadu,Others,1167736,757406,0.649,148724,0.196,0,2,3,-1
+2019,Chennai Centra,Tamil Nadu,Dravida Munnetra Kazhagam,1316388,785450,0.607,301520,0.384,0,3,1,-1
+2024,Chennai Centra,Tamil Nadu,Dravida Munnetra Kazhagam,1350161,730549,0.541,244689,0.335,0,3,1,1
+2009,Chennai Central,Tamil Nadu,Dravida Munnetra Kazhagam,1000705,610372,0.61,33454,0.055,0,4,1,-1
+2014,Chennai Central,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1328027,814894,0.614,45841,0.056,0,4,0,1
+2009,Chennai North,Tamil Nadu,Dravida Munnetra Kazhagam,1016663,659927,0.649,19153,0.029,0,5,1,-1
+2014,Chennai North,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1422386,910114,0.64,99704,0.11,0,5,0,1
+2019,Chennai North,Tamil Nadu,Dravida Munnetra Kazhagam,1444753,955545,0.672,461518,0.483,0,5,1,0
+2024,Chennai North,Tamil Nadu,Dravida Munnetra Kazhagam,1496224,902489,0.603,339222,0.376,0,5,1,1
+2009,Chennai South,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1162062,728118,0.627,32935,0.045,0,6,0,-1
+2014,Chennai South,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1795780,1081163,0.602,136625,0.126,0,6,0,0
+2019,Chennai South,Tamil Nadu,Dravida Munnetra Kazhagam,1916378,1125857,0.596,262223,0.233,0,6,1,0
+2024,Chennai South,Tamil Nadu,Dravida Munnetra Kazhagam,2023133,1099321,0.543,225945,0.206,0,6,1,1
+2004,Chidambaram,Tamil Nadu,Others,1125487,741925,0.659,87651,0.118,0,7,3,-1
+2009,Chidambaram,Tamil Nadu,Others,1126828,869428,0.772,99083,0.114,0,7,3,3
+2014,Chidambaram,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1366189,1088423,0.797,128495,0.118,0,7,0,3
+2019,Chidambaram,Tamil Nadu,Others,1459769,1153192,0.801,3219,0.003,0,7,3,0
+2024,Chidambaram,Tamil Nadu,Others,1519847,1167071,0.768,103554,0.089,0,7,3,3
+2004,Coimbatore,Tamil Nadu,Others,1584223,877688,0.554,164505,0.187,0,8,3,-1
+2009,Coimbatore,Tamil Nadu,Others,1163781,825118,0.709,38664,0.047,0,8,3,3
+2014,Coimbatore,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1720211,1176620,0.684,42016,0.036,0,8,0,3
+2019,Coimbatore,Tamil Nadu,Others,1909712,1250885,0.667,179143,0.143,0,8,3,0
+2024,Coimbatore,Tamil Nadu,Dravida Munnetra Kazhagam,2106124,1372833,0.652,118068,0.086,0,8,1,3
+2004,Cuddalore,Tamil Nadu,Dravida Munnetra Kazhagam,1206876,758178,0.628,131352,0.173,0,9,1,-1
+2009,Cuddalore,Tamil Nadu,Indian National Congress,986030,750000,0.761,23532,0.031,0,9,2,1
+2014,Cuddalore,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1247908,984538,0.789,203125,0.206,0,9,0,2
+2019,Cuddalore,Tamil Nadu,Dravida Munnetra Kazhagam,1342320,1043202,0.784,143983,0.138,0,9,1,0
+2024,Cuddalore,Tamil Nadu,Indian National Congress,1412746,1031563,0.73,185896,0.18,0,9,2,1
+2004,Dharmapuri,Tamil Nadu,Others,1295521,707804,0.546,216090,0.305,0,10,3,-1
+2009,Dharmapuri,Tamil Nadu,Dravida Munnetra Kazhagam,1069601,778634,0.728,135942,0.175,0,10,1,3
+2014,Dharmapuri,Tamil Nadu,Others,1358273,1101345,0.811,77146,0.07,0,10,3,1
+2019,Dharmapuri,Tamil Nadu,Dravida Munnetra Kazhagam,1453257,1223205,0.851,70753,0.058,0,10,1,3
+2024,Dharmapuri,Tamil Nadu,Dravida Munnetra Kazhagam,1524896,1247832,0.818,21300,0.017,0,10,1,1
+2004,Dindigul,Tamil Nadu,Indian National Congress,1137313,688646,0.606,155171,0.225,0,11,2,-1
+2009,Dindigul,Tamil Nadu,Indian National Congress,1085696,821253,0.756,54347,0.066,0,11,2,2
+2014,Dindigul,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1400531,1083364,0.774,127845,0.118,0,11,0,2
+2019,Dindigul,Tamil Nadu,Dravida Munnetra Kazhagam,1518633,1160046,0.773,538972,0.465,0,11,1,0
+2024,Dindigul,Tamil Nadu,Others,1607051,1149621,0.715,443821,0.386,0,11,3,1
+2009,Erode,Tamil Nadu,Others,1010079,768476,0.761,49336,0.064,0,12,3,-1
+2014,Erode,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1321395,1008582,0.763,211563,0.21,0,12,0,3
+2019,Erode,Tamil Nadu,Dravida Munnetra Kazhagam,1427534,1067863,0.758,210618,0.197,0,12,1,0
+2024,Erode,Tamil Nadu,Dravida Munnetra Kazhagam,1538778,1093423,0.711,236566,0.216,0,12,1,1
+2004,Gobichettipalayam,Tamil Nadu,Indian National Congress,1052350,677523,0.644,214477,0.317,0,13,2,-1
+2009,Kallakurichi,Tamil Nadu,Dravida Munnetra Kazhagam,1106352,857618,0.775,357571,0.417,0,14,1,-1
+2014,Kallakurichi,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1412499,1107241,0.784,223507,0.202,0,14,0,1
+2019,Kallakurichi,Tamil Nadu,Dravida Munnetra Kazhagam,1490339,1204375,0.816,399919,0.332,0,14,1,0
+2024,Kallakurichi,Tamil Nadu,Dravida Munnetra Kazhagam,1568681,1249568,0.797,53784,0.043,0,14,1,1
+2009,Kancheepuram,Tamil Nadu,Indian National Congress,1060188,787177,0.743,13103,0.017,0,15,2,-1
+2014,Kancheepuram,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1480123,1128399,0.762,146866,0.13,0,15,0,2
+2019,Kancheepuram,Tamil Nadu,Dravida Munnetra Kazhagam,1601060,1237612,0.787,286632,0.232,0,15,1,0
+2024,Kancheepuram,Tamil Nadu,Dravida Munnetra Kazhagam,1748866,1259578,0.72,221473,0.176,0,15,1,1
+2009,Kanniyakumari,Tamil Nadu,Dravida Munnetra Kazhagam,1178047,766034,0.65,65687,0.086,0,16,1,-1
+2014,Kanniyakumari,Tamil Nadu,Others,1467796,990742,0.675,128662,0.13,0,16,3,1
+2019,Kanniyakumari,Tamil Nadu,Indian National Congress,1477243,1048377,0.714,259933,0.248,0,16,2,3
+2024,Kanniyakumari,Tamil Nadu,Indian National Congress,1557915,1029055,0.661,179907,0.175,0,16,2,2
+2004,Karur,Tamil Nadu,Dravida Munnetra Kazhagam,1069359,742800,0.695,190876,0.257,0,17,1,-1
+2009,Karur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1012924,825860,0.815,47254,0.057,0,17,0,1
+2014,Karur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1298322,1046534,0.806,195247,0.187,0,17,0,0
+2019,Karur,Tamil Nadu,Indian National Congress,1365804,1103165,0.815,420546,0.381,0,17,2,0
+2024,Karur,Tamil Nadu,Indian National Congress,1429790,1132045,0.791,166816,0.147,0,17,2,2
+2004,Krishnagiri,Tamil Nadu,Dravida Munnetra Kazhagam,1252580,737744,0.589,119222,0.162,0,18,1,-1
+2009,Krishnagiri,Tamil Nadu,Dravida Munnetra Kazhagam,1014758,752583,0.742,76598,0.102,0,18,1,1
+2014,Krishnagiri,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1379957,1068391,0.774,206591,0.193,0,18,0,1
+2019,Krishnagiri,Tamil Nadu,Indian National Congress,1482269,1161369,0.797,156765,0.135,0,18,2,0
+2024,Krishnagiri,Tamil Nadu,Indian National Congress,1623179,1166156,0.718,192486,0.165,0,18,2,2
+2004,Madras Central,Tamil Nadu,Dravida Munnetra Kazhagam,1045260,512784,0.491,134178,0.262,0,19,1,-1
+2004,Madras North,Tamil Nadu,Dravida Munnetra Kazhagam,2000866,915786,0.458,253539,0.277,0,20,1,-1
+2004,Madras South,Tamil Nadu,Dravida Munnetra Kazhagam,1949904,934936,0.48,220740,0.236,0,21,1,-1
+2004,Madurai,Tamil Nadu,Others,1344023,738136,0.549,132840,0.18,0,22,3,-1
+2009,Madurai,Tamil Nadu,Dravida Munnetra Kazhagam,1022421,792011,0.775,140985,0.178,0,22,1,3
+2014,Madurai,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1441434,978346,0.679,197436,0.202,0,22,0,1
+2019,Madurai,Tamil Nadu,Others,1521452,1016026,0.678,139395,0.137,0,22,3,0
+2024,Madurai,Tamil Nadu,Others,1582271,986969,0.624,209409,0.212,0,22,3,3
+2009,Mayiladuthurai,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1091519,800627,0.734,36854,0.046,0,23,0,-1
+2014,Mayiladuthurai,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1350318,1025538,0.76,277050,0.27,0,23,0,0
+2019,Mayiladuthurai,Tamil Nadu,Dravida Munnetra Kazhagam,1466813,1097243,0.754,261314,0.238,0,23,1,0
+2024,Mayiladuthurai,Tamil Nadu,Indian National Congress,1545568,1087708,0.704,271183,0.249,0,23,2,1
+2004,Mayiladuturai,Tamil Nadu,Indian National Congress,1022018,693551,0.679,195691,0.282,0,24,2,-1
+2004,Nagapattinam,Tamil Nadu,Dravida Munnetra Kazhagam,1049004,749483,0.715,216223,0.288,0,25,1,-1
+2009,Nagapattinam,Tamil Nadu,Dravida Munnetra Kazhagam,982352,764572,0.778,47962,0.063,0,25,1,1
+2014,Nagapattinam,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1210626,942202,0.778,106079,0.113,0,25,0,1
+2019,Nagapattinam,Tamil Nadu,Others,1292695,1002208,0.783,211353,0.211,0,25,3,0
+2024,Nagapattinam,Tamil Nadu,Others,1345120,973011,0.723,208957,0.215,0,25,3,3
+2004,Nagercoil,Tamil Nadu,Others,1110014,670197,0.604,164294,0.245,0,26,3,-1
+2009,Namakkal,Tamil Nadu,Dravida Munnetra Kazhagam,1075526,846216,0.787,102431,0.121,0,27,1,-1
+2014,Namakkal,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1329552,1058755,0.796,294374,0.278,0,27,0,1
+2019,Namakkal,Tamil Nadu,Dravida Munnetra Kazhagam,1383282,1133774,0.831,265151,0.234,0,27,1,0
+2024,Namakkal,Tamil Nadu,Dravida Munnetra Kazhagam,1452562,1146303,0.789,29112,0.025,0,27,1,1
+2004,Nilgiris,Tamil Nadu,Indian National Congress,1317502,778708,0.591,236502,0.304,0,28,2,-1
+2009,Nilgiris,Tamil Nadu,Dravida Munnetra Kazhagam,1003168,709771,0.708,86021,0.121,0,28,1,2
+2014,Nilgiris,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1269163,933076,0.735,104940,0.112,0,28,0,1
+2019,Nilgiris,Tamil Nadu,Dravida Munnetra Kazhagam,1336480,1010719,0.77,205823,0.204,0,28,1,0
+2024,Nilgiris,Tamil Nadu,Dravida Munnetra Kazhagam,1428387,1018906,0.713,240585,0.236,0,28,1,1
+2004,Palani,Tamil Nadu,Indian National Congress,1088931,693929,0.637,231493,0.334,0,29,2,-1
+2004,Perambalur,Tamil Nadu,Dravida Munnetra Kazhagam,999508,705964,0.706,153333,0.217,0,30,1,-1
+2009,Perambalur,Tamil Nadu,Dravida Munnetra Kazhagam,1049033,834811,0.796,77604,0.093,0,30,1,1
+2014,Perambalur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1285434,1030826,0.802,213048,0.207,0,30,0,1
+2019,Perambalur,Tamil Nadu,Dravida Munnetra Kazhagam,1376502,1102767,0.809,403518,0.366,0,30,1,0
+2024,Perambalur,Tamil Nadu,Dravida Munnetra Kazhagam,1446352,1129226,0.78,389107,0.345,0,30,1,1
+2004,Periyakulam,Tamil Nadu,Indian National Congress,1056853,697773,0.66,21155,0.03,0,31,2,-1
+2004,Pollachi,Tamil Nadu,Others,1039279,641158,0.617,120921,0.189,0,32,3,-1
+2009,Pollachi,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1017811,773303,0.76,46025,0.06,0,32,0,3
+2014,Pollachi,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1381505,1012667,0.733,140974,0.139,0,32,0,0
+2019,Pollachi,Tamil Nadu,Dravida Munnetra Kazhagam,1716498,1081875,0.639,175883,0.163,0,32,1,0
+2024,Pollachi,Tamil Nadu,Dravida Munnetra Kazhagam,1597467,1126045,0.704,252042,0.224,0,32,1,1
+2004,Pudukkottai,Tamil Nadu,Dravida Munnetra Kazhagam,1234949,817046,0.662,156496,0.192,0,33,1,-1
+2004,Ramanathapuram,Tamil Nadu,Dravida Munnetra Kazhagam,1147726,672447,0.586,109950,0.164,0,34,1,-1
+2009,Ramanathapuram,Tamil Nadu,Dravida Munnetra Kazhagam,1133391,779721,0.688,69915,0.09,0,34,1,1
+2014,Ramanathapuram,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1455891,1001048,0.688,119324,0.119,0,34,0,1
+2019,Ramanathapuram,Tamil Nadu,Others,1553058,1066146,0.691,127122,0.119,0,34,3,0
+2024,Ramanathapuram,Tamil Nadu,Others,1617688,1109853,0.686,166782,0.15,0,34,3,3
+2004,Rasipuram,Tamil Nadu,Indian National Congress,1132426,693014,0.612,134533,0.194,0,35,2,-1
+2004,Salem,Tamil Nadu,Indian National Congress,1251141,740252,0.592,175627,0.237,0,36,2,-1
+2009,Salem,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1171839,895888,0.765,46491,0.052,0,36,0,2
+2014,Salem,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1498350,1150296,0.768,267610,0.233,0,36,0,0
+2019,Salem,Tamil Nadu,Dravida Munnetra Kazhagam,1580013,1255459,0.805,146926,0.117,0,36,1,0
+2024,Salem,Tamil Nadu,Dravida Munnetra Kazhagam,1658681,1304844,0.787,70357,0.054,0,36,1,1
+2004,Sivaganga,Tamil Nadu,Indian National Congress,1083542,664594,0.613,162725,0.245,0,37,2,-1
+2009,Sivaganga,Tamil Nadu,Indian National Congress,1092438,776037,0.71,3354,0.004,0,37,2,2
+2014,Sivaganga,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1412373,1027036,0.727,229385,0.223,0,37,0,2
+2019,Sivaganga,Tamil Nadu,Indian National Congress,1529700,1084468,0.715,332244,0.306,0,37,2,0
+2024,Sivaganga,Tamil Nadu,Indian National Congress,1633857,1053419,0.645,205664,0.195,0,37,2,2
+2004,Sivakasi,Tamil Nadu,Others,1313594,828082,0.63,164517,0.199,0,38,3,-1
+2004,Sriperumbudur,Tamil Nadu,Dravida Munnetra Kazhagam,1423561,842045,0.592,235346,0.279,0,39,1,-1
+2009,Sriperumbudur,Tamil Nadu,Dravida Munnetra Kazhagam,1201237,794505,0.661,25036,0.032,0,39,1,1
+2014,Sriperumbudur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1946503,1286647,0.661,102646,0.08,0,39,0,1
+2019,Sriperumbudur,Tamil Nadu,Dravida Munnetra Kazhagam,2176499,1406782,0.657,507955,0.361,0,39,1,0
+2024,Sriperumbudur,Tamil Nadu,Dravida Munnetra Kazhagam,2382119,1440935,0.605,487029,0.338,0,39,1,1
+2004,Tenkasi,Tamil Nadu,Others,1084708,709688,0.654,122176,0.172,0,40,3,-1
+2009,Tenkasi,Tamil Nadu,Others,1063614,748010,0.703,34677,0.046,0,40,3,3
+2014,Tenkasi,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1382081,1017938,0.737,161774,0.159,0,40,0,3
+2019,Tenkasi,Tamil Nadu,Dravida Munnetra Kazhagam,1472742,1065569,0.733,120286,0.113,0,40,1,0
+2024,Tenkasi,Tamil Nadu,Dravida Munnetra Kazhagam,1525439,1039119,0.681,196199,0.189,0,40,1,1
+2004,Thanjavur,Tamil Nadu,Dravida Munnetra Kazhagam,1030779,706888,0.686,119148,0.169,0,41,1,-1
+2009,Thanjavur,Tamil Nadu,Dravida Munnetra Kazhagam,1054118,808675,0.767,101787,0.126,0,41,1,1
+2014,Thanjavur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1340050,1012258,0.755,144119,0.142,0,41,0,1
+2019,Thanjavur,Tamil Nadu,Dravida Munnetra Kazhagam,1443417,1059223,0.744,368129,0.348,0,41,1,0
+2024,Thanjavur,Tamil Nadu,Dravida Munnetra Kazhagam,1501226,1028706,0.685,319583,0.311,0,41,1,1
+2009,Theni,Tamil Nadu,Indian National Congress,1074931,800576,0.745,6302,0.008,0,42,2,-1
+2014,Theni,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1441302,1075583,0.746,314532,0.292,0,42,0,2
+2019,Theni,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1800597,1173489,0.658,76693,0.065,0,42,0,0
+2024,Theni,Tamil Nadu,Dravida Munnetra Kazhagam,1622949,1141219,0.703,278825,0.244,0,42,1,0
+2009,Thiruvallur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1204209,850021,0.706,31673,0.037,0,43,0,-1
+2014,Thiruvallur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1702833,1254440,0.737,323430,0.258,0,43,0,0
+2019,Thiruvallur,Tamil Nadu,Indian National Congress,1882738,1408189,0.758,356955,0.253,0,43,2,0
+2024,Thiruvallur,Tamil Nadu,Indian National Congress,2085991,1417812,0.68,572155,0.404,0,43,2,2
+2009,Thoothukkudi,Tamil Nadu,Dravida Munnetra Kazhagam,949153,656365,0.692,76649,0.117,0,44,1,-1
+2014,Thoothukkudi,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1310597,916778,0.7,124002,0.135,0,44,0,1
+2019,Thoothukkudi,Tamil Nadu,Dravida Munnetra Kazhagam,1402826,991263,0.713,347209,0.35,0,44,1,0
+2024,Thoothukkudi,Tamil Nadu,Dravida Munnetra Kazhagam,1458430,978526,0.671,392738,0.401,0,44,1,1
+2004,Tindivanam,Tamil Nadu,Others,1158938,727774,0.628,91164,0.125,0,45,3,-1
+2004,Tiruchendur,Tamil Nadu,Dravida Munnetra Kazhagam,1031560,628693,0.61,181681,0.289,0,46,1,-1
+2004,Tiruchengode,Tamil Nadu,Dravida Munnetra Kazhagam,1443197,862183,0.597,179397,0.208,0,47,1,-1
+2019,Tiruchirappall,Tamil Nadu,Indian National Congress,1489425,1048062,0.713,459286,0.438,0,48,2,-1
+2024,Tiruchirappall,Tamil Nadu,Others,1553985,1055964,0.68,313094,0.297,0,48,3,2
+2004,Tiruchirappalli,Tamil Nadu,Others,1192254,707830,0.594,216725,0.306,0,49,3,-1
+2009,Tiruchirappalli,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1067193,719031,0.674,4335,0.006,0,49,0,3
+2014,Tiruchirappalli,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1387140,988250,0.712,150476,0.152,0,49,0,0
+2004,Tirunelveli,Tamil Nadu,Indian National Congress,1086290,631284,0.581,167075,0.265,0,50,2,-1
+2009,Tirunelveli,Tamil Nadu,Indian National Congress,1059687,701402,0.662,21303,0.03,0,50,2,2
+2014,Tirunelveli,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1420435,962330,0.678,126099,0.131,0,50,0,2
+2019,Tirunelveli,Tamil Nadu,Dravida Munnetra Kazhagam,1526692,1039761,0.688,185457,0.178,0,50,1,0
+2024,Tirunelveli,Tamil Nadu,Indian National Congress,1654503,1067448,0.645,165620,0.155,0,50,2,1
+2004,Tiruppattur,Tamil Nadu,Dravida Munnetra Kazhagam,1213662,774387,0.638,180902,0.234,0,51,1,-1
+2009,Tiruppur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,993758,742273,0.747,85346,0.115,0,52,0,-1
+2014,Tiruppur,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1375589,1050190,0.763,179315,0.171,0,52,0,0
+2019,Tiruppur,Tamil Nadu,Others,1490562,1119584,0.766,93368,0.083,0,52,3,0
+2024,Tiruppur,Tamil Nadu,Others,1608521,1142549,0.71,125928,0.11,0,52,3,3
+2009,Tiruvannamalai,Tamil Nadu,Dravida Munnetra Kazhagam,1052587,842279,0.8,148300,0.176,0,53,1,-1
+2014,Tiruvannamalai,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1352966,1067447,0.789,168606,0.158,0,53,0,1
+2019,Tiruvannamalai,Tamil Nadu,Dravida Munnetra Kazhagam,1431287,1151729,0.813,304187,0.264,0,53,1,0
+2024,Tiruvannamalai,Tamil Nadu,Dravida Munnetra Kazhagam,1533099,1146273,0.747,233931,0.204,0,53,1,1
+2004,Vandavasi,Tamil Nadu,Others,1128624,701659,0.622,151433,0.216,0,54,3,-1
+2004,Vellore,Tamil Nadu,Dravida Munnetra Kazhagam,1220454,745806,0.611,178610,0.239,0,55,1,-1
+2009,Vellore,Tamil Nadu,Dravida Munnetra Kazhagam,1010067,723658,0.716,107393,0.148,0,55,1,1
+2014,Vellore,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1312251,974770,0.743,59393,0.061,0,55,0,1
+2024,Vellore,Tamil Nadu,Dravida Munnetra Kazhagam,1528273,1129458,0.739,215702,0.191,0,55,1,0
+2009,Viluppuram,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1068171,796914,0.746,2797,0.004,0,56,0,-1
+2014,Viluppuram,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1387007,1067641,0.77,193367,0.181,0,56,0,0
+2019,Viluppuram,Tamil Nadu,Dravida Munnetra Kazhagam,1400389,1135540,0.819,128068,0.113,0,56,1,0
+2024,Viluppuram,Tamil Nadu,Others,1503115,1152667,0.767,70703,0.061,0,56,3,1
+2009,Virudhunagar,Tamil Nadu,Indian National Congress,992051,768609,0.775,15764,0.021,0,57,2,-1
+2014,Virudhunagar,Tamil Nadu,All India Anna Dravida Munnetra Kazhagam,1350495,1010930,0.749,145551,0.144,0,57,0,2
+2019,Virudhunagar,Tamil Nadu,Indian National Congress,1461240,1074735,0.747,154554,0.144,0,57,2,0
+2024,Virudhunagar,Tamil Nadu,Indian National Congress,1501942,1061901,0.707,4379,0.004,0,57,2,2
